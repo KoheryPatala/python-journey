@@ -1,4 +1,4 @@
-# Python Journey — Automation & Scripting
+# Python Journey - Automation & Scripting
 
 Starting point: `print()`, `for i in range(n)`, `def x()`.
 Pace: ~3–4 hrs/week → ~15 weeks to "solid intermediate".
