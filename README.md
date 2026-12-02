@@ -70,6 +70,7 @@ One repo with a README, `pyproject.toml`, tests, `--help`, and sane failure hand
 
 ```
 exercises/weekNN/   weekly tasks + tests (tests are the spec)
-notes/              your journal
+git-drills/         throwaway repos for Git practice (./setup.sh <drill>)
+notes/              your journal + notes/git.md cheat sheet
 .venv/              local environment (gitignored)
 ```
